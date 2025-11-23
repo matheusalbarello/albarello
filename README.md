@@ -56,21 +56,29 @@ Domínio técnico abrangente nas principais ferramentas, linguagens e plataforma
 
 ### 🔐 AppSec & DevSecOps
 
-* SAST/DAST (Fortify, Snyk, Checkmarx)
+* SAST/DAST (Fortify, Snyk, Checkmarx, CodeQL)
+* **SCA (Software Composition Analysis — Fortify / Sonatype)**
+* **Threat Modeling (STRIDE, LINDDUN, Attack Trees)**
 * CI/CD (GitHub Actions, GitLab CI, Azure DevOps)
-* Docker Security / Container Hardening
+* Docker Security / Container Hardening / Container Hardening
 
 ---
 
-## 📁 Estrutura do Repositório
+## 🎯 Missão
 
-```
-├── src/                 # Código-fonte principal
-├── config/              # Arquivos de configuração
-├── dashboards/          # Dashboards prontos para uso
-├── playbooks/           # Playbooks de resposta a incidentes
-└── docs/                # Documentação adicional
-```
+Fortalecer equipes e organizações por meio de **segurança inteligente, automação, threat detection e gestão de superfície de ataque**, transformando complexidade em clareza e risco em ação.
+
+## 🌎 Visão
+
+Criar ambientes digitais mais resilientes, conectando **estratégia, tecnologia e pessoas** em uma jornada contínua de evolução em segurança cibernética.
+
+## ⏳ Linha do Tempo
+
+* **2025 — Atual**: Global Head de ASM & CERT
+* **2023–2024**: Expansão internacional de programas de detecção e resposta
+* **2021–2023**: Consolidação de práticas de AppSec e segurança em cloud
+* **2018–2021**: Atuação em pentest, EHT e automação de segurança
+* **Início da carreira**: Desenvolvimento, infraestrutura e pesquisa em segurança
 
 ---
 
@@ -97,10 +105,6 @@ docker-compose up -d
 
 ---
 
-## 🧠 Roadmap
-
-*
-
 ---
 
 ## 🧩 Contribuição
@@ -117,8 +121,14 @@ Distribuído sob a licença MIT. Veja `LICENSE` para mais detalhes.
 
 ## 🛡️ Sobre o Autor
 
-Projeto mantido por **Matheus Albarello**, especialista em Cybersecurity, líder global em Attack Surface Management e entusiasta de automação e threat detection.
+Sou **Matheus Albarello**, especialista em Cybersecurity com atuação global em Attack Surface Management, Threat Detection e liderança estratégica. Acredito em **clareza, impacto, colaboração e evolução constante**.
+
+📫 **Contato**
+
+* LinkedIn: [https://www.linkedin.com/in/malbarello](https://www.linkedin.com/in/malbarello)
+* GitHub: [https://github.com/matheusalbarello](https://github.com/matheusalbarello)
+* Email: contato profissional
 
 ---
 
-**Stay safe, stay sharp.** 🔥
+**Stay safe, stay sharp.** 🔥, stay sharp.** 🔥, stay sharp.** 🔥
