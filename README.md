@@ -10,20 +10,55 @@ Este README serve como minha apresentação pessoal no GitHub — um resumo do m
 
 ## ⚡ Features
 
-* **Análise de superfície de ataque**: Identificação de ativos expostos e potenciais vetores de ataque.
-* **Monitoramento e automação**: Scripts e ferramentas para coleta contínua de informações.
-* **Playbooks de resposta a incidentes**.
-* **Dashboards e relatórios** com insights de risco.
-* **Padrões e frameworks** amplamente utilizados na indústria.
+Aqui estão algumas das minhas principais conquistas e áreas de impacto em Cybersecurity, Attack Surface Management e liderança técnica:
+
+* **Liderança Global em Attack Surface Management (ASM)**, estruturando visão estratégica, governança e execução em escala.
+* **Criação e operação de um CERT corporativo**, com foco em detecção, resposta e coordenação de incidentes.
+* **Desenvolvimento de programas de redução de superfície de ataque**, com priorização baseada em risco e automação.
+* **Condução de iniciativas avançadas de Threat Detection & Response**.
+* **Implementação de métricas, dashboards e frameworks de observabilidade de risco**.
+* **Mentoria e capacitação de times técnicos e multidisciplinares**.
+* **Adoção de metodologias AppSec, EHT (Ethical Hacking & Testing) e Cloud Security**.
+* **Experiência internacional e colaboração com equipes globais**.
 
 ---
 
 ## 🛠️ Tech Stack
 
-* **Python** para automação e coleta de dados
-* **Docker** para ambiente isolado
-* **API integrations** (Shodan, NIST NVD, etc.)
-* **Grafana / Kibana** para visualização
+Domínio técnico abrangente nas principais ferramentas, linguagens e plataformas de segurança, automação e infraestrutura:
+
+### 🔎 Segurança & ASM
+
+* Shodan, Censys, ZoomEye
+* NIST NVD, CVE/CVSS, MITRE ATT&CK
+* Nessus, Qualys, OpenVAS
+* Burp Suite, OWASP ZAP
+* OSINT Frameworks
+
+### ☁️ Cloud & Infra
+
+* AWS, Azure, GCP
+* Kubernetes, Docker
+* Terraform, Ansible
+
+### 💻 Linguagens & Automação
+
+* Python (avançado)
+* Bash / PowerShell
+* APIs REST para automação e integração
+
+### 📊 Observabilidade & Análise
+
+* Grafana
+* Kibana / Elasticsearch
+* Splunk
+* SIEM/SOAR
+
+### 🔐 AppSec & DevSecOps
+
+* SAST/DAST (Fortify, Snyk, Checkmarx)
+* CI/CD (GitHub Actions, GitLab CI, Azure DevOps)
+* Docker Security / Container Hardening
 
 ---
 
@@ -64,9 +99,7 @@ docker-compose up -d
 
 ## 🧠 Roadmap
 
-* [ ] Suporte a mais fontes OSINT
-* [ ] Módulo de Attack Surface Management com priorização
-* [ ] Integração com motores de Threat Intelligence
+*
 
 ---
 
