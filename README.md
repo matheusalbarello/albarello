@@ -62,8 +62,8 @@ Liderança orientada por impacto, clareza e governança — conectando tecnologi
 
 ## ⏳ **Cyber Leadership Timeline**
 
-* **2025 — Atual**: Global Head de ASM & CERT
-* **2023–2024**: Programas corporativos de Threat Detection & Risk Visibility
+* **2026 — Atual**: Information Security Manager
+* **2023–2026**: Programas corporativos globais de Threat Detection & Risk Visibility
 * **2021–2023**: AppSec, DevSecOps e Cloud Security
 * **2018–2021**: Ethical Hacking, automação e pesquisa
 * **Antes**: Desenvolvimento, infraestrutura e engenharia
